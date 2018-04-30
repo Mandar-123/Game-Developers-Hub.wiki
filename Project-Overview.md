@@ -30,5 +30,9 @@
 
 <b>User can search other users and other peoples games</b>
 <p align="center"><img src="https://github.com/Mandar-123/Game-Developers-Hub/blob/master/Sample_Photos/12-search.png" width="75%"/></p>
-<p align="center"><img src="https://github.com/Mandar-123/Game-Developers-Hub/blob/master/Sample_Photos/12-search.png" width="75%"/></p>
+<p align="center"><img src="https://github.com/Mandar-123/Game-Developers-Hub/blob/master/Sample_Photos/13-search.png" width="75%"/></p>
 
+<b>User can edit his profile, add skills, channge settings</b>
+<p align="center"><img src="https://github.com/Mandar-123/Game-Developers-Hub/blob/master/Sample_Photos/14-pers.png" width="75%"/></p>
+<p align="center"><img src="https://github.com/Mandar-123/Game-Developers-Hub/blob/master/Sample_Photos/15-skills.png" width="75%"/></p>
+<p align="center"><img src="https://github.com/Mandar-123/Game-Developers-Hub/blob/master/Sample_Photos/16-settings.png" width="75%"/></p>
